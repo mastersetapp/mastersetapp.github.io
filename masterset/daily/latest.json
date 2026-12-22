@@ -1,15 +1,15 @@
 {
-  "caption" : "Daily Mystery Card #39 🔍\n\nCan you name this Pokémon from a close-up of its card art? You get six guesses, and there's a new card every day at midnight ET.\n\nPlay it in the MasterSet app (link in bio) and drop your guess in the comments 👇\n\nYesterday's card (#38) was Serperior: Serperior VSTAR from Silver Tempest, illustrated by PLANETA Mochizuki.\n\n#pokemon #pokemontcg #pokemoncards #pokemoncollector #pokemoncommunity #tcg #dailypuzzle #guessthepokemon #pokemonart #mastersetapp",
-  "date" : "2026-12-21",
-  "image" : "39.jpg",
-  "number" : 39,
+  "caption" : "Daily Mystery Card #40 🔍\n\nCan you name this Pokémon from a close-up of its card art? You get six guesses, and there's a new card every day at midnight ET.\n\nPlay it in the MasterSet app (link in bio) and drop your guess in the comments 👇\n\nYesterday's card (#39) was Dragonite: Dragonite ex δ from Dragon Frontiers, illustrated by Ryo Ueda.\n\n#pokemon #pokemontcg #pokemoncards #pokemoncollector #pokemoncommunity #tcg #dailypuzzle #guessthepokemon #pokemonart #mastersetapp",
+  "date" : "2026-12-22",
+  "image" : "40.jpg",
+  "number" : 40,
   "reveal" : {
-    "answer" : "Serperior",
-    "cardName" : "Serperior VSTAR",
-    "illustrator" : "PLANETA Mochizuki",
-    "image" : "38-answer.jpg",
-    "number" : 38,
-    "setName" : "Silver Tempest"
+    "answer" : "Dragonite",
+    "cardName" : "Dragonite ex δ",
+    "illustrator" : "Ryo Ueda",
+    "image" : "39-answer.jpg",
+    "number" : 39,
+    "setName" : "Dragon Frontiers"
   },
-  "storyCaption" : "Daily Card #38: it was Serperior! Serperior VSTAR from Silver Tempest, illustrated by PLANETA Mochizuki."
+  "storyCaption" : "Daily Card #39: it was Dragonite! Dragonite ex δ from Dragon Frontiers, illustrated by Ryo Ueda."
 }
