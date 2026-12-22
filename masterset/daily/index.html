@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Daily Card #39 · MasterSet</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0 auto; padding: 32px 20px 64px; max-width: 34rem;
+    background: #0E1220; color: #EDEAE3;
+    font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  .eyebrow {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: .72rem; letter-spacing: .18em; text-transform: uppercase; color: #E0B252;
+  }
+  h1 { font-size: 1.7rem; margin: .3rem 0 1.6rem; }
+  section {
+    background: #171D31; border: 1px solid #262E48; border-radius: 14px;
+    padding: 18px; margin-bottom: 22px;
+  }
+  h2 { font-size: 1rem; margin: 0 0 .2rem; }
+  .note { color: #8790A8; margin: 0 0 14px; font-size: .92rem; }
+  img { width: 100%; border-radius: 10px; display: block; }
+  pre {
+    white-space: pre-wrap; font: inherit; font-size: .92rem; color: #C9C6BF;
+    background: #0E1220; border: 1px solid #262E48; border-radius: 10px;
+    padding: 12px 14px; margin: 14px 0 0;
+  }
+  .buttons { display: flex; gap: 10px; margin-top: 14px; }
+  button {
+    flex: 1; padding: 13px 10px; border-radius: 10px; border: 0;
+    font: inherit; font-weight: 600; background: #E0B252; color: #0E1220;
+  }
+  button.secondary { background: #262E48; color: #EDEAE3; }
+</style>
+</head>
+<body>
+<div class="eyebrow">MasterSet · 2026-12-21</div>
+<h1>Daily Card #39</h1>
+<section>
+  <h2>Feed post · #39</h2>
+  <p class="note">Post this one today. No spoilers in it.</p>
+  <img src="39.jpg" alt="Daily Mystery Card #39 close-up">
+  <div class="buttons">
+    <button onclick="shareImage('39.jpg', '39.jpg')">Save or share image</button>
+  </div>
+  <pre id="caption">Daily Mystery Card #39 🔍
+
+Can you name this Pokémon from a close-up of its card art? You get six guesses, and there&#39;s a new card every day at midnight ET.
+
+Play it in the MasterSet app (link in bio) and drop your guess in the comments 👇
+
+Yesterday&#39;s card (#38) was Serperior: Serperior VSTAR from Silver Tempest, illustrated by PLANETA Mochizuki.
+
+#pokemon #pokemontcg #pokemoncards #pokemoncollector #pokemoncommunity #tcg #dailypuzzle #guessthepokemon #pokemonart #mastersetapp</pre>
+  <div class="buttons">
+    <button class="secondary" onclick="copyText('caption', this)">Copy caption</button>
+  </div>
+</section>
+<section>
+  <h2>Story · yesterday&#39;s answer (#38)</h2>
+  <p class="note">Optional. Share to your Story so people can check their guess.</p>
+  <img src="38-answer.jpg" alt="Daily Card #38 answer">
+  <div class="buttons">
+    <button onclick="shareImage('38-answer.jpg', '38-answer.jpg')">Save or share image</button>
+  </div>
+  <pre id="story">Daily Card #38: it was Serperior! Serperior VSTAR from Silver Tempest, illustrated by PLANETA Mochizuki.</pre>
+  <div class="buttons">
+    <button class="secondary" onclick="copyText('story', this)">Copy caption</button>
+  </div>
+</section>
+<script>
+  async function shareImage(src, name) {
+    try {
+      const blob = await (await fetch(src, { cache: "no-store" })).blob();
+      const file = new File([blob], name, { type: "image/jpeg" });
+      if (navigator.canShare && navigator.canShare({ files: [file] })) {
+        await navigator.share({ files: [file] });
+        return;
+      }
+    } catch (e) { if (e.name === "AbortError") return; }
+    window.open(src, "_blank");  // Long-press the image to save it.
+  }
+  async function copyText(id, button) {
+    await navigator.clipboard.writeText(document.getElementById(id).textContent);
+    const label = button.textContent;
+    button.textContent = "Copied";
+    setTimeout(() => { button.textContent = label; }, 1500);
+  }
+</script>
+</body>
+</html>
