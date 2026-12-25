@@ -1,15 +1,15 @@
 {
-  "caption" : "Daily Mystery Card 42 🔍\n\nCan you name this Pokémon from a close-up of its card art? You get six guesses, and there's a new card every day at midnight ET.\n\nPlay it in the MasterSet app (link in bio) and drop your guess in the comments 👇\n\nYesterday's card (41) was Klang: Klang from Darkness Ablaze, illustrated by NC Empire.\n\n#pokemon #pokemontcg #pokemoncards #pokemoncollector #tcg",
-  "date" : "2026-12-24",
-  "image" : "42.jpg",
-  "number" : 42,
+  "caption" : "Daily Mystery Card 43 🔍\n\nCan you name this Pokémon from a close-up of its card art? You get six guesses, and there's a new card every day at midnight ET.\n\nPlay it in the MasterSet app (link in bio) and drop your guess in the comments 👇\n\nYesterday's card (42) was Poipole: Poipole from Unified Minds, illustrated by Shin Nagasawa.\n\n#pokemon #pokemontcg #pokemoncards #pokemoncollector #tcg",
+  "date" : "2026-12-25",
+  "image" : "43.jpg",
+  "number" : 43,
   "reveal" : {
-    "answer" : "Klang",
-    "cardName" : "Klang",
-    "illustrator" : "NC Empire",
-    "image" : "41-answer.jpg",
-    "number" : 41,
-    "setName" : "Darkness Ablaze"
+    "answer" : "Poipole",
+    "cardName" : "Poipole",
+    "illustrator" : "Shin Nagasawa",
+    "image" : "42-answer.jpg",
+    "number" : 42,
+    "setName" : "Unified Minds"
   },
-  "storyCaption" : "Daily Card 41: it was Klang! Klang from Darkness Ablaze, illustrated by NC Empire."
+  "storyCaption" : "Daily Card 42: it was Poipole! Poipole from Unified Minds, illustrated by Shin Nagasawa."
 }
